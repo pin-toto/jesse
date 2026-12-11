@@ -151,4 +151,4 @@ See the LICENSE file for more information.
 
 ## Author
 
-PINTOTO
+pin-toto
