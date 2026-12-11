@@ -39,14 +39,14 @@ void adding_regsCORE(Registry& reg) {
 
     reg.add("help", []() {
             return R"(  
-        === Jesse ===
+=== Jesse ===
 
-        time            Show current time
-        clear / cls     Clear terminal
-        dice            Roll a dice
-        exit / quit     Exit Jesse
+time            Show current time
+clear / cls     Clear terminal
+dice            Roll a dice
+exit / quit     Exit Jesse
 
-        ================
+================
         )";
         });
 
