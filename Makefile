@@ -1,4 +1,6 @@
 CXX = g++
+WINCXX = x86_64-w64-mingw32-g++
+
 CXXFLAGS = -std=c++17 -O2
 
 TARGET = jesse
@@ -9,7 +11,6 @@ all:
 	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
 
 windows:
-	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET).exe
-
+	$(WINCXX) $(CXXFLAGS) -Os -s -flto -static-libgcc -static-libstdc++ $(SRC) -o $(TARGET).exe
 clean:
 	rm -f $(TARGET) $(TARGET).exe
