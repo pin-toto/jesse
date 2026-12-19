@@ -4,6 +4,7 @@
 #include "core.h"
 #include "registry.h"
 #include "adder.h"
+#include "tokenizer.h"
 
 Core::Core() {
 
@@ -12,21 +13,23 @@ Core::Core() {
 
 }
 
-
 std::string Core::execute(std::string cmd) {
+    cmd = Trim_del(cmd);
+    cmd = toLower(cmd);
 
-    
-    cmd=Trim_del(cmd);
-    cmd=toLower(cmd);
+    auto tokens = tokenize(cmd);
 
-    if(registry.exists(cmd)) {
+    if(tokens.empty())
+        return "";
 
-        return registry.execute(cmd);
+    std::string command = tokens[0];
 
+
+    if(registry.exists(command))
+    {
+        return registry.execute(command, tokens);
     }
 
 
-    return super.execute(cmd);
-
-
-};
+    return super.execute(tokens);
+}

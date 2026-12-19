@@ -5,7 +5,7 @@
 #include <windows.h>
 #endif
 
-std::string clearScreen()
+std::string clearScreen(const std::vector<std::string>& tokens)
 {
 
 #ifdef _WIN32

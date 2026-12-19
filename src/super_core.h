@@ -1,7 +1,6 @@
 #ifndef SUPER_CORE_H
 #define SUPER_CORE_H
 
-
 #include<iostream>
 #include<string>
 #include "registry.h"
@@ -15,7 +14,7 @@ private:
 
 public:
     SuperCore();
-    std::string execute(std::string cmd);
+    std::string execute(const std::vector<std::string>& tokens);
 
 
 

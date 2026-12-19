@@ -4,7 +4,7 @@
 #include <sstream>
 #include <string>
 
-std::string getCurrentTime()
+std::string getCurrentTime(const std::vector<std::string>& tokens)
 {
     auto now = std::chrono::system_clock::now();
     std::time_t t = std::chrono::system_clock::to_time_t(now);

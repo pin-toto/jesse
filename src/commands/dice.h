@@ -3,8 +3,9 @@
 
 #include<string>
 
+#include <vector>
 
-std::string rollDice();
+std::string rollDice(const std::vector<std::string>& tokens);
 
 
 #endif
